@@ -1,1 +1,52 @@
-This is my API Technical Writing Portfolio.
+# How to use Swaggerhub for API Documentation
+
+## Create an Account
+
+Visit: https://app.swaggerhub.com/home
+
+Click on the "Sign Up" button.
+
+Fill out all the necessary information and create your account.
+
+## Create New API
+
+Click on the "Create New" button.
+
+Select the "Create New API" option from the drop-down menu.
+
+Fill out all the necessary details and create the API.
+
+## Edit API Information
+
+There are two ways to edit your API.
+
+1. Using Code Editor
+2. Using Visual Editor
+
+You can use the appropriate editor according to your requirements.
+
+### Using Code Editor
+
+Code Editor is used to make changes directly in the API code.
+
+Pros:
+* Can make changes to parameters, responses, and other important elements.
+
+Cons:
+* It is not easy to understand for the first-time users.
+* It is more prone to show unnecessary errors.
+
+
+### Using Visual Editor
+
+It is a special feature of Swaggerhub to ease the way of writing API Documentation.
+
+Pros:
+* It is very easy to write all the necessary information.
+* It is less likely to produce errors.
+
+Cons:
+* It cannot be used to edit parameters, responses, and other important elements.
+
+## Share API Documentation
+
