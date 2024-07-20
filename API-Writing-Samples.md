@@ -25,7 +25,7 @@ There are two ways to edit your API.
 
 You can use the appropriate editor according to your requirements.
 
-`Do not forget to save your changes.
+`Do not forget to save your changes.`
 
 ### Using Code Editor
 
