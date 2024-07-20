@@ -25,6 +25,8 @@ There are two ways to edit your API.
 
 You can use the appropriate editor according to your requirements.
 
+`Do not forget to save your changes.
+
 ### Using Code Editor
 
 Code Editor is used to make changes directly in the API code.
@@ -39,7 +41,7 @@ Cons:
 
 ### Using Visual Editor
 
-It is a special feature of Swaggerhub to ease the way of writing API Documentation.
+It is a special feature of Swaggerhub to ease the way of writing API documentation.
 
 Pros:
 * It is very easy to write all the necessary information.
@@ -50,3 +52,4 @@ Cons:
 
 ## Share API Documentation
 
+Click on the "Share and Collaborate" icon to share your API documentation.
