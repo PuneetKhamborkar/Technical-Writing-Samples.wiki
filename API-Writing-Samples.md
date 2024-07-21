@@ -2,6 +2,8 @@
 
 # How to use Swaggerhub for API Documentation
 
+Swageerhub is the IT industry's leading API documentation hub, which enables technical writers/information developers to create and manage APIs according to their requirements.
+
 # Table of Contents
 1. [Create an Account](#create-an-account)
 2. [Create New API](#create-new-api)
