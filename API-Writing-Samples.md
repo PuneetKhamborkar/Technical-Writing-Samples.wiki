@@ -1,8 +1,8 @@
 ![trial](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/trial.png?raw=true)
 
-# How to use Swaggerhub for API Documentation
+# How to use SwaggerHub for API Documentation
 
-Swaggerhub is the IT industry's leading API documentation hub, which enables technical writers/information developers to create and manage APIs according to their requirements.
+SwaggerHub is the IT industry's leading API documentation hub, which enables technical writers/information developers to create and manage APIs according to their requirements.
 
 # Table of Contents
 1. [Create an Account](#create-an-account)
@@ -53,7 +53,7 @@ Cons:
 
 ### Using Visual Editor
 
-It is a special feature of Swaggerhub to ease the way of writing API documentation.
+It is a special feature of SwaggerHub to ease the way of writing API documentation.
 
 Pros:
 * It is very easy to write all the necessary information.
@@ -66,11 +66,10 @@ Cons:
 
 Click on the "Share and Collaborate" icon to share your API documentation.
 
+You can also learn **how to use SwaggerHub** by watching this video.
+
 <div align="left">
       <a href="https://www.youtube.com/watch?v=epjFQ--Jr4Q">
          <img src="https://img.youtube.com/vi/epjFQ--Jr4Q/0.jpg" style="width:100%;">
       </a>
 </div>
-
-
-![trial](https://github.com/user-attachments/assets/5f76e02b-6f5a-40ea-abbe-233ae6070ac8)
