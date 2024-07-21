@@ -1,5 +1,13 @@
 # How to use Swaggerhub for API Documentation
 
+# Table of Contents
+1. [Create an Account](#create-an-account)
+2. [Create New API](#create-new-api)
+3. [Edit API Information](#edit-api-information)<br>
+3.1 [Using Code Editor](#using-code-editor)<br>
+3.2 [Using Visual Editor](#using-visual-editor)
+4. [Share API Documentation](#share-api-documentation)
+
 ## Create an Account
 
 Visit: https://app.swaggerhub.com/home
