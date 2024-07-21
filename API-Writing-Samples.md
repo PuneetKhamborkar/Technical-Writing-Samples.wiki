@@ -1,4 +1,4 @@
-[trial](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/trial.png)
+[trial](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/trial.png?raw=true)
 
 # How to use Swaggerhub for API Documentation
 
