@@ -1,4 +1,4 @@
-[Swaggerhub Icon](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/trial.png)
+[trial](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/trial.png)
 
 # How to use Swaggerhub for API Documentation
 
