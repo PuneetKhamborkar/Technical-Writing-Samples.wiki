@@ -14,7 +14,7 @@ Please visit [SwaggerHub](https://app.swaggerhub.com/home) and click on the "Log
 
 ## Create an Account
 
-To create an account:
+To create an account, choose one of the steps given below:
 
 1. Enter your existing email.id, if you already have an account.
 
@@ -25,6 +25,8 @@ To create an account:
 ![User Account](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/sh2.png)
 
 ## Create New API
+
+To start working on your APIs, follow the steps given below:
 
 1. Click on the "Create New" option.
 
