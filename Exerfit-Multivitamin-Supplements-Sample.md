@@ -1,15 +1,14 @@
 # Taglines for Exerfit Products
 
-`
-1. Essential Vitamins - Recover Your Body And Spirit 
-2. Vitamin C Complex - A Game Changer For Low Immunity
+`1. Essential Vitamins - Recover Your Body And Spirit`
 
-3. Hrit Ved - Win The Fight Against Cholesterol
+`2. Vitamin C Complex - A Game Changer For Low Immunity`
 
-4. Gluco Ved - A Tablet A Day Keeps Diabetes Away
+`3. Hrit Ved - Win The Fight Against Cholesterol`
 
-5. Amino Complex - Say No To Fatigue
-`
+`4. Gluco Ved - A Tablet A Day Keeps Diabetes Away`
+
+`5. Amino Complex - Say No To Fatigue`
 
 
 # A Blog on Top 5 Nutrients that are Crucial for Immunity
