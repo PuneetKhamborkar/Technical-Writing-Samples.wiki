@@ -8,9 +8,7 @@ Let's see how to log into SwaggerHub.
 
 ## SwaggerHub Homepage
 
-Visit: https://app.swaggerhub.com/home
-
-Click on the "Log in" button.
+Please visit [SwaggerHub](https://app.swaggerhub.com/home) and click on the "Log in" button.
 
 ![Log-in](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/sh1.png)
 
@@ -20,7 +18,7 @@ To create an account:
 
 1. Enter your existing email.id, if you already have an account.
 
-2. Click on either of the "Continue with Google," "Continue with Microsoft," or "Continue with GitHub" icons to use your respective credentials to log in.
+2. Click on either of the "Continue with Google," "Continue with Microsoft," or "Continue with GitHub" buttons to use your respective credentials to log in.
 
 3. Click on the "Sign up" link to create a new account.
 
@@ -34,7 +32,7 @@ To create an account:
 
 ![Create New](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/sh3.png)
 
-Enter all the necessary project details and click on the "Create API" icon.
+Enter all the necessary project details and click on the "Create API" button.
 
 ![Create API](https://github.com/PuneetKhamborkar/Technical-Writing-Samples/blob/main/sh4.png)
 
